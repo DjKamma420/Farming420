@@ -1,5 +1,15 @@
 # Farming420
 
+
+
+# After all updates, this projekt is not up to date. I will not proceed with going further with it.
+
+
+
+
+
+
+
 Farming420 is a profile-aware **Hypixel SkyBlock farming progression and profit planner**.
 
 Live app: **https://djkamma420.github.io/Farming420/**
